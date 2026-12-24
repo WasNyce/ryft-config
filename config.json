@@ -3,7 +3,7 @@
   "version": "1.0",
   "gameZipUrl": "https://pub-c937fe910161402a8fcf63ce1f4fe1f1.r2.dev/2.5.zip",
   "gameZipSha256": "905C5FC6E62DA7B6BEF578EA978775FD151F032BAE178D81475637D8E0A8A947",
-  "gameExe": "FortniteClient-Win64-Shipping.exe",
+  "gameExe": "2.5/FortniteGame/Binaries/Win64/FortniteClient-Win64-Shipping.exe",
   "discordClientId": "1584827396605874218",
   "onlineConfig": "https://raw.githubusercontent.com/wasnyce/ryft-config/main/config.json",
   "newsCount": 2,
