@@ -7,11 +7,15 @@
   "newsCount": 2,
   "shop": [
     {
-      "name": "Donation pack",
-      "tag": "Donator",
+      "name": "Donation Bundle",
+      "tag": "Donation PACK",
       "price": "$9.99",
       "image": "",
-      "items": ["+1  donator name tag", "+3500 v-bucks"]
+      "items": [
+        "+1  Donator name tag",
+        "+1  Donator Icon",
+        "+3500 v-bucks"
+      ]
     }
   ],
   "news": [
@@ -19,7 +23,7 @@
       "title": "RYFT LAUNCHER UPDATE 0.6",
       "body": "The wait is over. Connect your Discord account and get READY to jump into Ryft when the first build drops. Date: TBD",
       "date": "12-23-26",
-      "pinned": false
+      "pinned": true
     },
     {
       "title": "THE FIRST BUILD 0.5",
