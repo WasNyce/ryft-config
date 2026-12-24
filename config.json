@@ -7,14 +7,38 @@
   "newsCount": 2,
   "shop": [
     {
-      "name": "Donation Bundle",
-      "tag": "Donation PACK",
-      "price": "$9.99",
+      "name": "Starter Pack",
+      "tag": "STARTER",
+      "price": "$2.99",
       "image": "",
       "items": [
-        "+1  Donator name tag",
-        "+1  Donator Icon",
-        "+3500 v-bucks"
+        "+500  Ryft Coins",
+        "+1  Ryft outfit",
+        "+5  Battle Pass levels"
+      ]
+    },
+    {
+      "name": "Battle Bundle",
+      "tag": "BATTLE PASS",
+      "price": "$7.99",
+      "image": "",
+      "items": [
+        "Battle Pass",
+        "+15  Battle Pass levels",
+        "+1,000  Ryft Coins",
+        "+2  Ryft outfits"
+      ]
+    },
+    {
+      "name": "Ultimate Bundle",
+      "tag": "ULTIMATE",
+      "price": "$14.99",
+      "image": "",
+      "items": [
+        "Battle Pass",
+        "+30  Battle Pass levels",
+        "+2,500  Ryft Coins",
+        "+4  Ryft outfits"
       ]
     }
   ],
