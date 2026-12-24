@@ -8,17 +8,20 @@
     {
       "title": "Ryft is live",
       "body": "Connect your Discord, then install the game when the first build is out.",
-      "pinned": true
+      "date": "12-23-26",
+      "pinned": false
     },
     {
       "title": "Stats are coming",
       "body": "The Stats tab will be filled in with a later update.",
+      "date": "12-23-26",
       "pinned": false
     },
     {
       "title": "First build",
-      "body": "No game build is out yet. Watch this space.",
-      "pinned": false
+      "body": "The launcher is finally out!",
+      "date": "12-23-26",
+      "pinned": true
     }
   ]
 }
