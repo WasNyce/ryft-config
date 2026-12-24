@@ -1,22 +1,31 @@
-
 {
   "version": "1.0",
   "gameZipUrl": "",
   "gameZipSha256": "",
   "gameExe": "Game.exe",
   "discordClientId": "1584827396605874218",
+  "newsCount": 2,
+  "shop": [
+    {
+      "name": "Donation pack",
+      "tag": "Donator",
+      "price": "$9.99",
+      "image": "",
+      "items": ["+1  donator name tag", "+3500 v-bucks"]
+    }
+  ],
   "news": [
     {
       "title": "RYFT LAUNCHER UPDATE 0.6",
       "body": "The wait is over. Connect your Discord account and get READY to jump into Ryft when the first build drops. Date: TBD",
       "date": "12-23-26",
-      "pinned": true
+      "pinned": false
     },
     {
       "title": "THE FIRST BUILD 0.5",
       "body": "The Ryft Launcher has officially arrived. Expect gameplay to be here before early 2027.",
       "date": "12-19-26",
       "pinned": false
-    },
+    }
   ]
 }
