@@ -1,48 +1,12 @@
+
 {
   "version": "1.0",
-  "gameZipUrl": "",
+  "gameZipUrl": "https://pub-c937fe910161402a8fcf63ce1f4fe1f1.r2.dev/2.5.zip",
   "gameZipSha256": "",
   "gameExe": "Game.exe",
   "discordClientId": "1584827396605874218",
+  "onlineConfig": "https://raw.githubusercontent.com/wasnyce/ryft-config/main/config.json",
   "newsCount": 2,
-  "shop": [
-    {
-      "name": "Donation pack",
-      "tag": "DONATION",
-      "price": "$2.99",
-      "image": "",
-      "items": [
-        "+850  Ryft Coins",
-        "+Donator Icon",
-        "+Donator perk in discord",
-        "+Donation nametag"
-      ]
-    },
-    {
-      "name": "Donation expert",
-      "tag": "Donation expert",
-      "price": "$7.99",
-      "image": "",
-      "items": [
-        "Battle Pass",
-        "+15  Battle Pass levels",
-        "+1,000  Ryft Coins",
-        "+1  outfits"
-      ]
-    },
-    {
-      "name": "Ultimate Bundle",
-      "tag": "ULTIMATE",
-      "price": "$14.99",
-      "image": "",
-      "items": [
-        "Battle Pass",
-        "+30  Battle Pass levels",
-        "+2,500  Ryft Coins",
-        "+2 outfits"
-      ]
-    }
-  ],
   "news": [
     {
       "title": "RYFT LAUNCHER UPDATE 0.6",
@@ -55,6 +19,44 @@
       "body": "The Ryft Launcher has officially arrived. Expect gameplay to be here before early 2027.",
       "date": "12-19-26",
       "pinned": false
+    }
+  ],
+  "shop": [
+    {
+      "name": "Donation pack",
+      "tag": "DONATION",
+      "price": "$2.99",
+      "image": "",
+      "items": [
+        "+850 Ryft Coins",
+        "+Donator Icon",
+        "+Donator perk in discord",
+        "+Donation nametag"
+      ]
+    },
+    {
+      "name": "Donation expert",
+      "tag": "Donation expert",
+      "price": "$7.99",
+      "image": "",
+      "items": [
+        "Battle Pass",
+        "+15 Battle Pass levels",
+        "+1,000 Ryft Coins",
+        "+1 outfits"
+      ]
+    },
+    {
+      "name": "Ultimate Bundle",
+      "tag": "ULTIMATE",
+      "price": "$14.99",
+      "image": "",
+      "items": [
+        "Battle Pass",
+        "+30 Battle Pass levels",
+        "+2,500 Ryft Coins",
+        "+2 outfits"
+      ]
     }
   ]
 }
