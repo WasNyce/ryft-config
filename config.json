@@ -7,26 +7,26 @@
   "newsCount": 2,
   "shop": [
     {
-      "name": "Starter Pack",
-      "tag": "STARTER",
+      "name": "Donation pack"
       "price": "$2.99",
       "image": "",
       "items": [
-        "+500  Ryft Coins",
-        "+1  Ryft outfit",
-        "+5  Battle Pass levels"
+        "+850  V-bucks",
+        "+Donator Icon",
+        "+Donator perk in discord",
+        "+Donation nametag",
       ]
     },
     {
-      "name": "Battle Bundle",
-      "tag": "BATTLE PASS",
+      "name": "Donation expert",
+      "tag": "Donation expert",
       "price": "$7.99",
       "image": "",
       "items": [
         "Battle Pass",
         "+15  Battle Pass levels",
-        "+1,000  Ryft Coins",
-        "+2  Ryft outfits"
+        "+1,000  V-bucks",
+        "+1  outfits"
       ]
     },
     {
@@ -37,8 +37,8 @@
       "items": [
         "Battle Pass",
         "+30  Battle Pass levels",
-        "+2,500  Ryft Coins",
-        "+4  Ryft outfits"
+        "+2,500  V-bucks",
+        "+2 outfits"
       ]
     }
   ],
