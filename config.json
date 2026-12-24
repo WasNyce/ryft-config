@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "gameZipUrl": "",
+  "gameZipSha256": "",
+  "gameExe": "Game.exe",
+  "discordClientId": "1584827396605874218",
+  "news": [
+    {
+      "title": "Welcome to Ryft",
+      "body": "Connect your Discord, then install the game when the first build is out.",
+      "pinned": true
+    },
+    {
+      "title": "Stats are coming",
+      "body": "The Stats tab will be filled in with a later update.",
+      "pinned": false
+    },
+    {
+      "title": "First build",
+      "body": "No game build is out yet. Watch this space.",
+      "pinned": false
+    }
+  ]
+}
